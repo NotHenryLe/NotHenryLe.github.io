@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hoang Le, embedded and IoT engineer</title>
-<meta name="description" content="Hoang Le is a Computer Engineering student at HCMUT working on embedded firmware, IoT gateways and applied AI. Projects, experience and résumé.">
-<meta property="og:title" content="Hoang Le, embedded and IoT engineer">
-<meta property="og:description" content="Computer Engineering student at HCMUT working on embedded firmware, IoT gateways and applied AI.">
+<title>Hoang Le, computer engineer</title>
+<meta name="description" content="Hoang Le is a Computer Engineering student at HCMUT. Work in electricity price forecasting, smart parking, IoT and edge AI, with résumé and contact.">
+<meta property="og:title" content="Hoang Le, computer engineer">
+<meta property="og:description" content="Computer Engineering student at HCMUT. Work in electricity price forecasting, smart parking, IoT and edge AI.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://nothenryle.github.io/">
-<meta name="theme-color" content="#ffcd38">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffcd38'/%3E%3Cpath d='M32 46C22 38 14 26 12 12c10 6 17 16 20 34Zm0 0c10-8 18-20 20-34-10 6-17 16-20 34Z' fill='%2317734a'/%3E%3Cpath d='M32 46C25 34 26 18 32 6c6 12 7 28 0 40Z' fill='%232c9a63'/%3E%3Cpath d='M17 44h30l-4 16H21Z' fill='%23d9502b'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131417" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -18,167 +21,152 @@
   try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <style>
-  :root {
-    color-scheme: light;
-    --bg: #fff; --ink: #0d2e23; --soft: #4a6359; --rule: #cfdcd5; --link: #11633f;
-    --sky: #ffcd38; --cloudy: #a9bdb6; --on-sky: #0d2e23; --sun: #ff7b2e;
-    --hill-far: #8fc06a; --hill: #3f9a5c; --ground: #0f4a34;
-    --panel: #fff; --prop: #0d2e23; --cloud: #fff; --btn: #0d2e23; --on-btn: #fff; --on-tag: #ffcd38;
-    /* same in both themes */
-    --band: #0f4a34; --on-band: #fff; --on-band-soft: #c4ddd0; --band-rule: #2f6b53;
-    --yellow: #ffcd38; --water: #2f8fe0; --pot: #d9502b;
-  }
+  :root { color-scheme: light; --bg: #fff; --ink: #1b1f27; --soft: #585e68; --rule: #dfe2e6; --btn: #1b1f27; --on-btn: #fff; }
   @media (prefers-color-scheme: dark) {
-    :root:not([data-theme=light]) {
-      color-scheme: dark;
-      --bg: #0a1d16; --ink: #edf5f0; --soft: #a5bcb1; --rule: #26443a; --link: #8fdcb0;
-      --sky: #14503a; --cloudy: #2a4c42; --on-sky: #fff; --sun: #ffe9a8;
-      --hill-far: #1f6a4b; --hill: #12492f; --ground: #071711;
-      --panel: #0a1d16; --prop: #03100b; --cloud: #4d7566; --btn: #ffcd38; --on-btn: #0d2e23; --on-tag: #0d2e23;
-    }
+    :root:not([data-theme=light]) { color-scheme: dark; --bg: #131417; --ink: #f1f2f4; --soft: #a4a9b2; --rule: #30333a; --btn: #f1f2f4; --on-btn: #1b1f27; }
   }
-  :root[data-theme=dark] {
-    color-scheme: dark;
-    --bg: #0a1d16; --ink: #edf5f0; --soft: #a5bcb1; --rule: #26443a; --link: #8fdcb0;
-    --sky: #14503a; --cloudy: #2a4c42; --on-sky: #fff; --sun: #ffe9a8;
-    --hill-far: #1f6a4b; --hill: #12492f; --ground: #071711;
-    --panel: #0a1d16; --prop: #03100b; --cloud: #4d7566; --btn: #ffcd38; --on-btn: #0d2e23; --on-tag: #0d2e23;
-  }
+  :root[data-theme=dark] { color-scheme: dark; --bg: #131417; --ink: #f1f2f4; --soft: #a4a9b2; --rule: #30333a; --btn: #f1f2f4; --on-btn: #1b1f27; }
 
   * { box-sizing: border-box; min-width: 0; margin: 0; }
-  html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   body { background: var(--bg); color: var(--ink); font: 16px/1.6 "Be Vietnam Pro", system-ui, sans-serif; overflow-x: clip; }
-  a { color: var(--link); text-underline-offset: 3px; }
-  :focus-visible { outline: 3px solid var(--water); outline-offset: 3px; border-radius: 6px; }
+  a { color: inherit; text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid #2f7bff; outline-offset: 3px; border-radius: 6px; }
   h1, h2, h3 { font-weight: 800; letter-spacing: -.025em; text-wrap: balance; }
-  h1 { font-size: clamp(36px, 4.5vw, 58px); line-height: 1.06; }
-  h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; }
-  h3 { font-size: 20px; line-height: 1.3; letter-spacing: -.01em; }
+  h1 { font-size: clamp(34px, 4.6vw, 58px); line-height: 1.08; max-width: 17em; }
+  h2 { font-size: clamp(28px, 3.2vw, 40px); line-height: 1.12; }
+  h3 { font-size: 18px; line-height: 1.35; letter-spacing: -.01em; }
   p { text-wrap: pretty; }
   ul { padding: 0; list-style: none; }
 
   .in { max-width: 1240px; margin-inline: auto; }
-  .band { padding: clamp(56px, 7vw, 104px) max(5vw, 20px); }
-  .sub { color: var(--soft); }
+  .band { padding: clamp(48px, 5.5vw, 80px) max(5vw, 20px); }
+  .line { border-top: 1px solid var(--rule); }
+  .soft { color: var(--soft); }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border: 2px solid currentColor; border-radius: 10px; background: none; color: inherit; font: inherit; font-weight: 600; line-height: 1; text-decoration: none; cursor: pointer; }
   .btn.main { background: var(--btn); border-color: var(--btn); color: var(--on-btn); }
   .btn:hover { translate: 0 -2px; }
-  .row { display: flex; flex-wrap: wrap; gap: 12px; }
 
-  /* Hero: sky, hills and bench are one drawing that runs under both columns */
-  .hero { position: relative; isolation: isolate; overflow: clip; background: var(--sky); color: var(--on-sky); padding-inline: max(5vw, 20px); }
-  .hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--cloudy); opacity: var(--gloom, 0); transition: opacity .5s; }
-  nav { display: flex; align-items: center; gap: 4px 22px; padding-block: 14px; }
-  nav a { color: inherit; text-decoration: none; font-weight: 500; line-height: 44px; }
+  nav { display: flex; align-items: center; gap: 4px 24px; padding-block: 14px; }
+  nav a { text-decoration: none; font-weight: 500; line-height: 44px; }
   nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-  nav .me { font-weight: 800; font-size: 20px; letter-spacing: -.02em; margin-right: auto; }
+  nav .me { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; letter-spacing: -.02em; margin-right: auto; }
   nav button { width: 44px; height: 44px; border: 0; background: none; color: inherit; cursor: pointer; display: grid; place-items: center; }
-  .stage { display: grid; grid-template: "text scene" auto "panel scene" 1fr / minmax(0, 9fr) minmax(0, 11fr); column-gap: 32px; }
-  .text { grid-area: text; padding-top: clamp(20px, 4vw, 56px); display: grid; gap: 20px; justify-items: start; }
-  .text p { font-size: 18px; max-width: 32em; }
-  .scene { grid-area: scene; align-self: end; position: relative; z-index: -1; aspect-ratio: 720 / 700; }
-  .scene svg { display: block; width: 100%; height: 100%; overflow: visible; }
-  .tag { position: absolute; translate: -50% 0; padding: 3px 10px; border-radius: 7px; background: var(--panel); color: var(--ink); font-size: 14px; font-weight: 500; white-space: nowrap; }
-  .tag.on { background: var(--btn); color: var(--on-tag); }
-  .tag.no { background: #b3261e; color: #fff; }
 
-  .panel { grid-area: panel; align-self: end; margin-block: 28px 32px; padding: 18px 20px 20px; border-radius: 16px; background: var(--panel); color: var(--ink); }
-  .panel h2 { font-size: 18px; letter-spacing: -.01em; }
-  .dials { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 28px; margin-block: 8px; }
+  /* Hero */
+  .hero { padding: 0 max(5vw, 20px) clamp(40px, 5vw, 64px); }
+  .intro { display: grid; gap: 20px; justify-items: start; padding-block: clamp(24px, 4vw, 52px) clamp(32px, 4vw, 48px); }
+  .intro p { font-size: 18px; max-width: 42em; }
+  .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .tiles a { display: block; text-decoration: none; }
+  .tiles svg { display: block; width: 100%; aspect-ratio: 5 / 4; border-radius: 14px; margin-bottom: 12px; transition: translate .25s; }
+  .tiles a:hover svg { translate: 0 -5px; } .tiles a:hover h2 { text-decoration: underline; }
+  .tiles h2 { font-size: 17px; letter-spacing: -.01em; line-height: 1.3; }
+  .tiles p { font-size: 15px; }
+
+  /* One frame for every project; only the art changes */
+  .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 14px 48px; align-items: end; margin-bottom: 32px; }
+  .when { font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+  .work { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 32px 48px; }
+  .art { position: relative; isolation: isolate; overflow: clip; border-radius: 18px; display: flex; flex-direction: column; background: var(--ground); }
+  .scene { position: relative; z-index: -1; margin-top: auto; aspect-ratio: 900 / 690; }
+  .scene > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .scene text { font-family: "Be Vietnam Pro", system-ui, sans-serif; }
+  .tag { position: absolute; translate: -50% 0; padding: 3px 10px; border-radius: 7px; background: #fff; color: #1b1f27; font-size: 14px; font-weight: 500; white-space: nowrap; }
+  .tag.on { background: #1b1f27; color: #fff; }
+  .tag.no { background: #b3261e; color: #fff; }
+  .ctl { margin: 0 14px 14px; padding: 14px 18px 16px; border: 0; border-radius: 12px; background: var(--bg); }
+  .ctl p { font-size: 15px; line-height: 1.5; }
+  .ctl .soft { font-size: 13.5px; margin-top: 6px; }
+  .why { min-height: 3em; }
+  .pick { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .pick label { position: relative; }
+  .pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .pick span { display: block; padding: 0 14px; line-height: 42px; border: 1px solid var(--soft); border-radius: 9px; font-size: 15px; font-weight: 500; }
+  .pick input:checked + span { background: var(--btn); border-color: var(--btn); color: var(--on-btn); }
+  .pick input:focus-visible + span { outline: 3px solid #2f7bff; outline-offset: 2px; }
+  .dials { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 28px; margin-bottom: 6px; }
   .dials label { display: grid; grid-template-columns: 1fr auto; font-size: 15px; font-weight: 500; }
   .dials output { white-space: nowrap; font-weight: 800; font-variant-numeric: tabular-nums; }
-  .dials input { grid-column: 1 / -1; width: 100%; height: 36px; margin: 0; accent-color: #1c8a55; cursor: pointer; }
-  #why { min-height: 3.1em; font-size: 15px; line-height: 1.55; }
-  .panel .sub { font-size: 14px; margin-top: 6px; }
+  .dials input { grid-column: 1 / -1; width: 100%; height: 34px; margin: 0; accent-color: var(--ink); cursor: pointer; }
 
-  /* Scene motion */
+  .facts { display: grid; align-content: space-between; }
+  .facts li { padding-block: 16px; border-top: 1px solid var(--rule); }
+  .facts li:first-child { border-top: 0; padding-top: 0; } .facts li:last-child { padding-bottom: 0; }
+  .facts b { display: block; font-size: 32px; line-height: 1.15; font-weight: 800; letter-spacing: -.03em; }
+  .facts h3 { margin-bottom: 3px; } .facts p { font-size: 15px; line-height: 1.55; color: var(--soft); }
+  .roomy h3 { font-size: 22px; } .roomy p { font-size: 16px; }
+  .stack { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px 32px; margin-top: 24px; font-size: 15px; }
+
+  /* Forecast */
+  .big { position: absolute; left: 6%; top: 5%; color: #fff; font-weight: 500; line-height: 1.35; }
+  .big b { display: block; font-size: clamp(44px, 6vw, 80px); line-height: 1; font-weight: 800; letter-spacing: -.045em; }
+  .axis { font-size: 20px; fill: #fff; }
+  #next, #day { transition: opacity .35s; } .is-next #day, .is-day #next { opacity: 0; }
+
+  /* Parking */
+  #arm { transition: transform .9s cubic-bezier(.4, 0, .2, 1); }
+  .checks { min-height: 55px; align-content: start; display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 8px; font-size: 15px; }
+  .checks li { display: flex; align-items: center; gap: 6px; }
+  .checks svg { width: 18px; height: 18px; flex: none; }
+  .checks .bad { font-weight: 600; }
+
+  /* Garden */
   .leaf { transition: transform .6s, fill .6s; }
   .cloud { transition: transform .8s; }
-  .beam { opacity: 0; transition: opacity .4s; }
-  .lit .beam { opacity: .62; }
-  .flow, .drops { visibility: hidden; }
-  .wet .flow, .wet .drops { visibility: visible; }
+  .beam { opacity: 0; transition: opacity .4s; } .lit .beam { opacity: .62; }
+  .flow, .drops { visibility: hidden; } .wet .flow, .wet .drops { visibility: visible; }
   .flow { stroke-dasharray: 16 12; animation: flow .7s linear infinite; }
   .drops circle { animation: drop .8s ease-in infinite; }
-  .blades { animation: spin var(--spin, 1s) linear infinite; animation-play-state: paused; }
-  .windy .blades { animation-play-state: running; }
+  .blades { animation: spin var(--spin, 1s) linear infinite paused; } .windy .blades { animation-play-state: running; }
   .wind { opacity: 0; transition: opacity .3s; } .windy .wind { opacity: 1; }
+  #garden-art::before { content: ""; position: absolute; inset: 0; z-index: -2; background: #a9bdb6; opacity: var(--gloom, 0); transition: opacity .5s; }
   @keyframes flow { to { stroke-dashoffset: -28; } }
   @keyframes drop { from { transform: translateY(-4px); } to { transform: translateY(34px); opacity: 0; } }
   @keyframes spin { to { transform: rotate(360deg); } }
 
-  /* Work */
-  .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 16px 56px; align-items: end; margin-bottom: 40px; }
-  .head p { font-size: 17px; }
-  .when { font-weight: 600; margin-bottom: 8px; }
-  .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px 32px; }
-  .facts b { display: block; font-size: clamp(38px, 4.4vw, 60px); line-height: 1; font-weight: 800; letter-spacing: -.04em; color: var(--link); margin-bottom: 14px; white-space: nowrap; }
-  .facts h3 { margin-bottom: 6px; }
-  .facts p { font-size: 15.5px; }
-  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 40px; margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--rule); }
-
-  .deep { background: var(--band); color: var(--on-band); }
-  .deep a { color: var(--yellow); } .deep .sub { color: var(--on-band-soft); }
-  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px clamp(40px, 6vw, 88px); }
-  .bars { display: grid; gap: 40px; align-content: start; }
-  .bars h3 { margin-bottom: 14px; }
-  .bar { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); align-items: center; gap: 14px; margin-top: 10px; }
-  .bar i { display: flex; align-items: center; justify-content: flex-end; height: 46px; padding-right: 12px; border-radius: 6px; font: 800 20px/1 "Be Vietnam Pro", sans-serif; background: #4f9173; color: #fff; }
-  .bar i.hit { background: var(--yellow); color: #0d2e23; }
-  .split { display: flex; gap: 4px; }
-  .split span { padding: 12px 14px; border-radius: 6px; background: #2f6b53; line-height: 1.25; font-size: 15px; }
-  .split b { display: block; font-size: 26px; font-weight: 800; }
-  .split .hit { background: var(--yellow); color: #0d2e23; }
-  .list > li { padding-block: 18px; border-top: 1px solid var(--rule); }
-  .list > li:last-child { padding-bottom: 0; }
-  .deep .list > li, .deep .foot { border-color: var(--band-rule); }
-  .list h3 { font-size: 18px; margin-bottom: 4px; }
-
-  .two h2 { font-size: clamp(26px, 2.8vw, 34px); margin-bottom: 20px; }
-  .rule { border-top: 1px solid var(--rule); }
-  .courses { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 32px; margin-top: 26px; }
-  .courses h3, .also h3 { font-size: 16px; margin-bottom: 6px; }
-  dl > div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 16px; padding-block: 12px; border-top: 1px solid var(--rule); }
-  dl > div:first-child { border-top: 0; padding-top: 0; }
+  /* The rest */
+  .two { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 48px; }
+  .list li { padding-block: 16px; border-top: 1px solid var(--rule); }
+  .list li:first-child { border-top: 0; padding-top: 0; } .list li:last-child { padding-bottom: 0; }
+  .courses { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 32px; margin-top: 24px; }
+  .courses h3, .also h3 { font-size: 16px; margin-bottom: 4px; }
+  dl > div { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 16px; padding-block: 11px; border-top: 1px solid var(--rule); }
+  dl > div:first-of-type { border-top: 0; }
   dt { font-weight: 600; } dd { margin: 0; }
-  .also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--rule); }
+  .also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+  .also p { font-size: 18px; line-height: 1.45; }
 
-  footer { position: relative; isolation: isolate; overflow: clip; background: var(--sky); color: var(--on-sky); padding: clamp(64px, 8vw, 112px) max(5vw, 20px) 0; }
-  footer .in { display: grid; gap: 22px; justify-items: start; min-height: 600px; align-content: start; }
-  footer p { font-size: 18px; max-width: 34em; }
-  footer .mail { color: inherit; font-size: clamp(21px, 3.4vw, 38px); font-weight: 800; letter-spacing: -.02em; text-decoration-thickness: 3px; }
-  footer svg { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; z-index: -1; }
-  .made { position: absolute; bottom: 18px; color: #fff; font-size: 14px; }
+  footer { background: #1b1f27; color: #fff; padding: clamp(56px, 6vw, 88px) max(5vw, 20px) 28px; --btn: #fff; --on-btn: #1b1f27; }
+  footer .in { display: grid; gap: 20px; justify-items: start; }
+  footer p { font-size: 18px; }
+  .mail { font-size: clamp(21px, 3.4vw, 38px); font-weight: 800; letter-spacing: -.02em; text-decoration-thickness: 3px; }
+  footer .made { font-size: 14px; color: #a4a9b2; margin-top: 36px; }
 
   @media (max-width: 960px) {
-    .stage { grid-template: "text" "scene" "panel" / minmax(0, 1fr); }
-    .scene { width: 100%; max-width: 620px; justify-self: center; margin-top: 12px; }
-    .panel { margin-block: 14px 0; padding-block: 20px; }
-    .hero { padding-bottom: 28px; }
-    .facts { grid-template-columns: 1fr 1fr; }
-    .head, .two { grid-template-columns: minmax(0, 1fr); }
+    .head, .work, .two { grid-template-columns: minmax(0, 1fr); }
+    .tiles { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
   }
-  @media (max-width: 760px) { nav .sec { display: none; } footer svg { height: 44%; } }
+  @media (max-width: 760px) { nav .sec { display: none; } }
   @media (max-width: 560px) {
-    .also, .courses { grid-template-columns: minmax(0, 1fr); }
-    .facts { gap: 32px 20px; }
-    .dials { gap: 4px 20px; }
-    .dials label { font-size: 14px; }
-    .split span { padding-inline: 9px; } .split b { font-size: 21px; }
-    .bar { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    .courses, .also { grid-template-columns: minmax(0, 1fr); }
+    .axis { font-size: 32px; }
+    .tag { font-size: 13px; padding: 2px 7px; }
+    .ctl { margin: 0 8px 8px; padding: 12px 14px 14px; }
+    .dials { gap: 2px 18px; } .dials label { font-size: 14px; }
     dl > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
-    .tag { font-size: 13px; padding: 2px 8px; }
   }
-  @media (max-width: 380px) { .facts, .dials { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 380px) { .dials { grid-template-columns: minmax(0, 1fr); } }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before { animation: none !important; transition: none !important; }
   }
   @media print {
-    :root, :root[data-theme=dark] { color-scheme: light; --bg: #fff; --ink: #000; --soft: #444; --link: #000; --band: #fff; --on-band: #000; --on-band-soft: #444; --sky: #fff; --on-sky: #000; }
-    .scene, .panel, nav, footer svg, .made, footer .row, .hero .row { display: none; }
-    .band, footer { padding-block: 20px; } footer .in { min-height: 0; }
-    .deep a { color: #000; }
+    :root, :root[data-theme=dark] { color-scheme: light; --bg: #fff; --ink: #000; --soft: #444; --rule: #ccc; }
+    nav, .tiles, .art, .row, .made { display: none; }
+    .work { grid-template-columns: minmax(0, 1fr); } .band, footer { padding-block: 16px; }
+    footer { background: none; color: #000; }
   }
 </style>
 </head>
@@ -186,9 +174,9 @@
 
 <header class="hero" id="top">
   <nav class="in" aria-label="Sections">
-    <a class="me" href="#top">Hoang Le</a>
-    <a class="sec" href="#projects">Projects</a>
-    <a class="sec" href="#experience">Experience</a>
+    <a class="me" href="#top"><img src="hl-logo.svg" alt="" width="40" height="40">Hoang Le</a>
+    <a class="sec" href="#forecast">Work</a>
+    <a class="sec" href="#teaching">Teaching</a>
     <a class="sec" href="#education">Education</a>
     <a class="sec" href="#skills">Skills</a>
     <a href="#contact">Contact</a>
@@ -196,19 +184,154 @@
       <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20Z"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
     </button>
   </nav>
-
-  <div class="stage in">
-    <div class="text">
-      <h1>Hoang Le builds devices that sense, decide and act</h1>
-      <p>Computer Engineering student at Ho Chi Minh City University of Technology, graduating in 2027. I work on embedded firmware, IoT systems and applied AI.</p>
+  <div class="in">
+    <div class="intro">
+      <h1>Hoang Le builds connected systems, from firmware to forecasts</h1>
+      <p>Computer Engineering student at Ho Chi Minh City University of Technology (HCMUT), graduating in 2027. My work covers embedded devices, backend platforms, computer vision and time-series forecasting.</p>
       <div class="row">
         <a class="btn main" href="Hoang-Le-Resume.pdf" download>Download résumé</a>
         <a class="btn" href="https://github.com/NotHenryLe" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
+    <div class="tiles">
+      <a href="#forecast">
+        <svg viewBox="130 60 687 550" preserveAspectRatio="xMidYMid slice" style="background:#2447d8" aria-hidden="true"><use href="#curve"/></svg>
+        <h2>Electricity price forecasting</h2><p class="soft">Viettel Solutions internship</p>
+      </a>
+      <a href="#parking">
+        <svg viewBox="150 185 500 400" preserveAspectRatio="xMidYMid slice" style="background:#cdd3db" aria-hidden="true"><path d="M0 520h900v200H0Z" fill="#3c414a"/><use href="#car"/></svg>
+        <h2>Smart Parking</h2><p class="soft">Capstone project, in progress</p>
+      </a>
+      <a href="#garden">
+        <svg viewBox="82 140 600 480" preserveAspectRatio="xMidYMid slice" style="background:#ffcd38" aria-hidden="true"><circle cx="540" cy="260" r="100" fill="#ff7b2e"/><path d="M0 578h900v200H0Z" fill="#0f4a34"/><use href="#aloe"/></svg>
+        <h2>Smart Garden</h2><p class="soft">IoT course project</p>
+      </a>
+      <a href="#edge">
+        <svg viewBox="205 145 490 392" preserveAspectRatio="xMidYMid slice" style="background:#ff8a68" aria-hidden="true"><use href="#pixels"/><use href="#board"/></svg>
+        <h2>ESP32 and Edge AI</h2><p class="soft">Embedded project</p>
+      </a>
+    </div>
+  </div>
+</header>
 
-    <div class="scene" id="scene">
-      <svg viewBox="0 0 720 700" role="img" aria-label="Illustration of the Smart Garden: an aloe in a terracotta pot with a water tank, pump hose, fan, grow light and two ESP32-S3 boards.">
+<main>
+  <section class="band line" id="forecast">
+    <div class="in">
+      <div class="head">
+        <div><p class="when">Jun – Aug 2026, Solution Consulting Intern</p><h2>Forecasting electricity prices at Viettel Solutions</h2></div>
+        <p>An AI agent prototype that forecasts the System Marginal Price (SMP) in Vietnam’s wholesale electricity market, 48 half-hour cycles per day. Built as an independent counterpart to a commercial project for a power generation company.</p>
+      </div>
+      <div class="work">
+        <div class="art is-day" id="forecast-art" style="--ground:#2447d8">
+          <div class="scene">
+            <svg viewBox="0 0 900 690" role="img" aria-label="Illustrative daily price curve with a dip at midday, an evening peak and a forecast band.">
+              <defs><clipPath id="past"><rect width="555" height="690"/></clipPath></defs>
+              <g id="curve">
+                <circle cx="470" cy="325" r="92" fill="#ffd24a"/>
+                <path id="area" fill="#1731a3"/>
+              </g>
+              <g id="day"><path id="band" fill="#fff" opacity=".34"/><path id="mid" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 13" stroke-linecap="round"/></g>
+              <g id="next"><path id="seen" fill="none" stroke="#fff" stroke-width="7" clip-path="url(#past)"/><g id="dot" fill="#fff"><rect x="-10" y="-26" width="20" height="52" rx="10" opacity=".45"/><circle r="11"/></g></g>
+              <path d="M40 610h820" stroke="#fff" stroke-width="2" opacity=".6"/>
+              <g class="axis" text-anchor="middle"><text x="86" y="655">00:00</text><text x="265" y="655">06:00</text><text x="450" y="655">12:00</text><text x="635" y="655">18:00</text><text x="814" y="655">24:00</text></g>
+            </svg>
+            <p class="big"><b id="wape">~24%</b><span id="wape-t">error (WAPE) at day-ahead</span></p>
+          </div>
+          <form class="ctl" autocomplete="off">
+            <div class="pick" role="radiogroup" aria-label="Forecast horizon">
+              <label><input type="radio" name="horizon" value="next"><span>Next cycle</span></label>
+              <label><input type="radio" name="horizon" value="day" checked><span>Day ahead</span></label>
+            </div>
+            <p class="why" id="fc-why" aria-live="polite"></p>
+            <p class="soft">The curve is a drawing, not market data. The error figures are from my backtest, 2026 regime.</p>
+          </form>
+        </div>
+        <ul class="facts">
+          <li><b>120 days</b><h3>of rolling-origin backtesting</h3><p>Robust to zero prices and spread across 2021–2026. Compared SARIMAX harmonic regression, persistence baselines and an LSTM, then built a multi-horizon forecast router.</p></li>
+          <li><b>81%</b><h3>of the error is in the curve’s shape</h3><p>This error decomposition showed that level-correction approaches cannot close the day-ahead gap.</p></li>
+          <li><b>95,000+</b><h3>half-hourly cycles collected</h3><p>A dual-write pipeline on PostgreSQL/TimescaleDB, after studying how SMP forms (merit-order dispatch, price cap, wet/dry hydro regimes, solar duck curve) and ranking exogenous drivers.</p></li>
+          <li><h3>Python computes, Gemini narrates</h3><p>The bilingual LLM layer only routes and explains. Each forecast keeps a provenance record, and there is an offline fallback.</p></li>
+          <li><h3>Dashboard, chat and voice</h3><p>A FastAPI console with a P10–P90 band and a local wake-word voice interface in Vietnamese (Silero VAD, sherpa-onnx). Handed over to the team head as a documented, reproducible archive.</p></li>
+        </ul>
+      </div>
+      <div class="stack soft"><p>Python, statsmodels, PostgreSQL/TimescaleDB, FastAPI, Gemini API, ONNX</p></div>
+    </div>
+  </section>
+
+  <section class="band line" id="parking">
+    <div class="in">
+      <div class="head">
+        <div><p class="when">Sep 2026 – present, three-member capstone at HCMUT</p><h2>Smart Parking Management System</h2></div>
+        <p>A platform for a 60-bay lot that compares each exiting vehicle with its entry record and holds or flags mismatches. Phase 1 is validated in software and simulation, with a hardware pilot planned for 2027.</p>
+      </div>
+      <div class="work">
+        <div class="art" id="parking-art" style="--ground:#cdd3db">
+          <div class="scene">
+            <svg viewBox="0 0 900 690" role="img" aria-label="Illustration of a car at a parking exit with a barrier, a camera and a card reader.">
+              <path d="M-900 70h2700v26H-900Z" fill="#b3bbc6"/>
+              <g fill="#b9c1cb"><path d="M60 96h44v430H60ZM796 96h44v430h-44Z"/></g>
+              <g fill="#e4e8ed"><path d="M150 330h40v190h-40ZM620 330h40v190h-40Z" opacity=".6"/></g>
+              <rect x="130" y="130" width="96" height="96" rx="12" fill="#1f5fd1"/><path d="M162 206v-56h20a18 18 0 0 1 0 36h-20" fill="none" stroke="#fff" stroke-width="13"/>
+              <path d="M-900 520h2700v900H-900Z" fill="#3c414a"/>
+              <path d="M190 690 262 520M622 690 548 520" stroke="#f2c230" stroke-width="9"/>
+              <g id="car">
+                <ellipse cx="400" cy="548" rx="190" ry="14" fill="#000" opacity=".28"/>
+                <path d="M252 490h54v44q0 14-14 14h-26q-14 0-14-14ZM494 490h54v44q0 14-14 14h-26q-14 0-14-14Z" fill="#1b1f27"/>
+                <path d="M278 352 306 262q8-24 34-24h120q26 0 34 24l28 90Z" fill="var(--car, #e8543f)"/>
+                <path d="M296 350 320 272q4-12 18-12h124q14 0 18 12l24 78Z" fill="#26364d"/><path d="M400 260h62q14 0 18 12l24 78h-60Z" fill="#3b506e"/>
+                <path d="M262 330h-20q-14 0-14 12v10h42ZM538 330h20q14 0 14 12v10h-42Z" fill="var(--car, #e8543f)"/>
+                <path d="M240 392q4-46 52-46h216q48 0 52 46v88q0 24-24 24H264q-24 0-24-24Z" fill="var(--car, #e8543f)"/>
+                <path d="M470 346h38q48 0 52 46v88q0 24-24 24h-66Z" fill="#000" opacity=".16"/>
+                <path d="M256 388q4-18 24-18h30q-2 34-36 34h-18ZM544 388q-4-18-24-18h-30q2 34 36 34h18Z" fill="#fff4cf"/>
+                <rect x="330" y="372" width="140" height="28" rx="8" fill="#1b1f27"/>
+                <rect x="318" y="420" width="164" height="50" rx="6" fill="#fff" stroke="#1b1f27" stroke-width="3"/>
+                <text id="plate" x="400" y="454" text-anchor="middle" font-size="26" font-weight="800" fill="#1b1f27" textLength="140" lengthAdjust="spacingAndGlyphs">00A-123.45</text>
+                <path id="cover" d="M384 412l108 6-4 62-112-4Z" fill="#8a6f55" visibility="hidden"/>
+              </g>
+              <path d="M700 250v300" stroke="#1b1f27" stroke-width="11"/><path d="M716 236 640 214l-9 34 76 22Z" fill="#f3f5f7"/><path d="M640 214l-9 34-17-5 9-34Z" fill="#1b1f27"/>
+              <path d="M620 238 300 420v60l190 0Z" fill="#5aa6ff" opacity=".2"/>
+              <g transform="translate(748 510)">
+                <rect x="-28" y="-46" width="62" height="130" rx="8" fill="#f2c230"/><path d="M4-46h22q8 0 8 8V76q0 8-8 8H4Z" fill="#d3a31b"/>
+                <rect x="-16" y="16" width="38" height="28" rx="5" fill="#1b1f27"/><circle id="lamp" cx="3" cy="30" r="7" fill="#37c871"/>
+                <g id="arm"><path d="M0-10h-600v20H0Z" fill="#fff"/><path d="M-60-10h-60v20h60ZM-180-10h-60v20h60ZM-300-10h-60v20h60ZM-420-10h-60v20h60ZM-540-10h-60v20h60Z" fill="#d8362a"/></g>
+                <circle r="13" fill="#1b1f27"/>
+              </g>
+            </svg>
+            <span class="tag" id="gate" style="left:83.5%;top:87.5%"></span>
+          </div>
+          <form class="ctl" autocomplete="off">
+            <div class="pick" role="radiogroup" aria-label="Exit scenario">
+              <label><input type="radio" name="exit" value="ok" checked><span>Same vehicle</span></label>
+              <label><input type="radio" name="exit" value="swap"><span>Different plate</span></label>
+              <label><input type="radio" name="exit" value="cover"><span>Covered plate</span></label>
+              <label><input type="radio" name="exit" value="dup"><span>Duplicated plate</span></label>
+            </div>
+            <ul class="checks" id="checks"></ul>
+            <p class="why" id="pk-why" aria-live="polite"></p>
+            <p class="soft">A simplified exit check with a made-up plate.</p>
+          </form>
+        </div>
+        <ul class="facts">
+          <li><b>112 / 112</b><h3>attack exits stopped</h3><p>Composed photos with mismatched, covered or duplicated plates were run through the full gate chain. For valid entries the barrier opened within 1.33 s at the 95th percentile.</p></li>
+          <li><b>94.8%</b><h3>of plates read without error</h3><p>I trained a YOLO11n character detector for one-line and two-line Vietnamese plates, served on CPU with ONNX Runtime and measured on 305 cropped public plate photos.</p></li>
+          <li><b>0 of 3,000</b><h3>events lost in restart tests</h3><p>FastAPI backend with an MQTT broker, TimescaleDB and Redis, plus a Next.js operator dashboard and public availability board, on Docker Compose.</p></li>
+          <li><b>2,300+</b><h3>automated tests</h3><p>A Unity simulation of 60 ultrasonic sensors and 7 cameras also drives the real platform over MQTT, to compare the two bay-sensing methods.</p></li>
+        </ul>
+      </div>
+      <div class="stack soft"><p>Python, FastAPI, MQTT, PostgreSQL/TimescaleDB, Next.js, PyTorch, ONNX, Unity, Docker</p></div>
+    </div>
+  </section>
+
+  <section class="band line" id="garden">
+    <div class="in">
+      <div class="head">
+        <div><p class="when">Nov – Dec 2026, individual course project at HCMUT</p><h2>Smart Garden IoT System</h2></div>
+        <p>A bench-tested prototype: two ESP32-S3 nodes, a Python gateway and the CoreIOT cloud platform monitor a plant pot and its water tank, and drive a pump, fan, grow light and shade.</p>
+      </div>
+      <div class="work">
+        <div class="art" id="garden-art" style="--ground:#ffcd38">
+          <div class="scene" id="scene" style="aspect-ratio:900/720">
+            <svg viewBox="-90 -20 900 720" role="img" aria-label="Illustration of the Smart Garden: an aloe in a terracotta pot with a water tank, pump hose, fan, grow light and two ESP32-S3 boards.">
         <defs>
           <linearGradient id="gw" x1="0" x2="1"><stop stop-color="#55b4f5"/><stop offset="1" stop-color="#2377c9"/></linearGradient>
           <linearGradient id="gb" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ff5cc0" stop-opacity=".95"/><stop offset="1" stop-color="#ff5cc0" stop-opacity=".1"/></linearGradient>
@@ -216,206 +339,186 @@
           <clipPath id="cp"><path d="M262 462h236l-30 128H292Z"/></clipPath>
         </defs>
 
-        <circle cx="560" cy="196" r="128" fill="var(--sun)"/>
-        <g fill="var(--cloud)">
+        <circle cx="560" cy="196" r="128" fill="#ff7b2e"/>
+        <g fill="#fff">
           <path class="cloud" id="c1" d="M470 250a44 44 0 0 1 8-87 66 66 0 0 1 124-18 54 54 0 0 1 82 44 32 32 0 0 1-6 61Z"/>
           <path class="cloud" id="c2" d="M80 90a32 32 0 0 1 6-63 48 48 0 0 1 90-12 40 40 0 0 1 60 32 24 24 0 0 1-4 43Z" opacity=".85"/>
         </g>
 
-        <path d="M-2400 480C-1700 380-1200 520-700 440S-200 380 60 450s340-60 560-10 700 80 1000-20 900 40 1400 20v800H-2400Z" fill="var(--hill-far)"/>
-        <path d="M-2400 540C-1500 470-900 560-420 510s460 20 700-10 420-40 700 10 900-40 2000 10v700H-2400Z" fill="var(--hill)"/>
-        <rect x="-3000" y="578" width="7000" height="2400" fill="var(--ground)"/>
+        <path d="M-2400 480C-1700 380-1200 520-700 440S-200 380 60 450s340-60 560-10 700 80 1000-20 900 40 1400 20v800H-2400Z" fill="#8fc06a"/>
+        <path d="M-2400 540C-1500 470-900 560-420 510s460 20 700-10 420-40 700 10 900-40 2000 10v700H-2400Z" fill="#3f9a5c"/>
+        <rect x="-3000" y="578" width="7000" height="2400" fill="#0f4a34"/>
 
         <!-- grow light -->
-        <path d="M640 578V70q0-34-34-34H410q-30 0-30 30v24" fill="none" stroke="var(--prop)" stroke-width="12" stroke-linecap="round"/>
+        <path d="M640 578V70q0-34-34-34H410q-30 0-30 30v24" fill="none" stroke="#0d2e23" stroke-width="12" stroke-linecap="round"/>
         <path d="M640 578V70q0-34-34-34H410" fill="none" stroke="#5f8274" stroke-width="3"/>
         <path class="beam" d="M306 132h148l92 330H214Z" fill="url(#gb)"/>
-        <path d="M296 128q8-42 52-42h64q44 0 52 42Z" fill="var(--prop)"/><path d="M380 86h32q44 0 52 42h-84Z" fill="#071b14"/>
+        <path d="M296 128q8-42 52-42h64q44 0 52 42Z" fill="#0d2e23"/><path d="M380 86h32q44 0 52 42h-84Z" fill="#071b14"/>
         <rect x="300" y="126" width="160" height="10" rx="5" fill="#ff8fd3"/>
 
-        <!-- plant and pot -->
-        <g id="plant" transform="translate(380 470)"></g>
-        <path d="M262 462h236l-30 128H292Z" fill="var(--pot)"/>
+        <g id="aloe"><g id="plant" transform="translate(380 470)"></g>
+        <path d="M262 462h236l-30 128H292Z" fill="#d9502b"/>
         <path d="M400 462h98l-30 128h-88Z" fill="#a83718" clip-path="url(#cp)"/>
         <rect x="248" y="440" width="264" height="40" rx="8" fill="#ec6a42"/><path d="M400 440h104q8 0 8 8v24q0 8-8 8H390Z" fill="#c8451f"/>
-        <ellipse cx="380" cy="443" rx="118" ry="9" id="soil" fill="#4a2c1c"/>
+        <ellipse cx="380" cy="443" rx="118" ry="9" id="soil" fill="#4a2c1c"/></g>
         <path d="M284 590h330l40 14H300Z" fill="#000" opacity=".22"/>
 
         <!-- soil probe -->
         <path d="M470 400v46" stroke="#e8efe9" stroke-width="10"/><rect x="458" y="372" width="24" height="38" rx="4" fill="#1b5fae"/>
-        <path d="M482 390c60 0 46 150 62 160" fill="none" stroke="var(--prop)" stroke-width="4"/>
+        <path d="M482 390c60 0 46 150 62 160" fill="none" stroke="#0d2e23" stroke-width="4"/>
 
         <!-- tank, hose, pump -->
         <rect x="38" y="372" width="136" height="206" rx="14" fill="#fff" opacity=".42"/>
         <g clip-path="url(#ct)"><rect id="water" x="38" y="372" width="136" height="206" fill="url(#gw)"/></g>
         <rect x="50" y="386" width="10" height="176" rx="5" fill="#fff" opacity=".55"/>
-        <rect x="38" y="372" width="136" height="206" rx="14" fill="none" stroke="var(--prop)" stroke-width="5"/>
-        <rect x="28" y="356" width="156" height="20" rx="6" fill="var(--prop)"/>
-        <g fill="#dfe8e3"><circle cx="90" cy="356" r="11"/><circle cx="122" cy="356" r="11"/></g><g fill="var(--prop)"><circle cx="90" cy="356" r="5"/><circle cx="122" cy="356" r="5"/></g>
-        <rect x="118" y="534" width="42" height="34" rx="6" fill="var(--prop)"/>
-        <path id="hose" d="M140 536V330q0-34 36-34h64q36 0 36 34v92" fill="none" stroke="var(--prop)" stroke-width="13" stroke-linecap="round"/>
+        <rect x="38" y="372" width="136" height="206" rx="14" fill="none" stroke="#0d2e23" stroke-width="5"/>
+        <rect x="28" y="356" width="156" height="20" rx="6" fill="#0d2e23"/>
+        <g fill="#dfe8e3"><circle cx="90" cy="356" r="11"/><circle cx="122" cy="356" r="11"/></g><g fill="#0d2e23"><circle cx="90" cy="356" r="5"/><circle cx="122" cy="356" r="5"/></g>
+        <rect x="118" y="534" width="42" height="34" rx="6" fill="#0d2e23"/>
+        <path id="hose" d="M140 536V330q0-34 36-34h64q36 0 36 34v92" fill="none" stroke="#0d2e23" stroke-width="13" stroke-linecap="round"/>
         <path class="flow" d="M140 536V330q0-34 36-34h64q36 0 36 34v92" fill="none" stroke="#6cc4ff" stroke-width="6"/>
         <g class="drops" fill="#2f8fe0"><circle cx="276" cy="428" r="6"/><circle cx="286" cy="420" r="5" style="animation-delay:.25s"/><circle cx="268" cy="418" r="5" style="animation-delay:.5s"/></g>
 
         <!-- boards -->
         <g id="nodeB" transform="translate(186 540)"><rect width="74" height="48" rx="6" fill="#1b5fae"/><rect x="9" y="9" width="28" height="30" rx="3" fill="#dfe8e3"/><g fill="#ffcd38"><circle cx="48" cy="14" r="3"/><circle cx="57" cy="14" r="3"/><circle cx="66" cy="14" r="3"/><circle cx="48" cy="24" r="3"/><circle cx="57" cy="24" r="3"/><circle cx="66" cy="24" r="3"/><circle cx="48" cy="34" r="3"/><circle cx="57" cy="34" r="3"/><circle cx="66" cy="34" r="3"/></g></g>
-        <g id="nodeA" transform="translate(496 540)"><rect width="104" height="48" rx="6" fill="var(--prop)"/><rect x="9" y="9" width="32" height="30" rx="3" fill="#dfe8e3"/><rect x="50" y="10" width="44" height="18" rx="2" fill="#7fe0a7"/><circle cx="54" cy="38" r="3.5" fill="#7fe0a7"/><circle cx="66" cy="38" r="3.5" fill="#ffcd38"/></g>
+        <g id="nodeA" transform="translate(496 540)"><rect width="104" height="48" rx="6" fill="#0d2e23"/><rect x="9" y="9" width="32" height="30" rx="3" fill="#dfe8e3"/><rect x="50" y="10" width="44" height="18" rx="2" fill="#7fe0a7"/><circle cx="54" cy="38" r="3.5" fill="#7fe0a7"/><circle cx="66" cy="38" r="3.5" fill="#ffcd38"/></g>
         <path d="M224 606C280 660 480 660 546 606" fill="none" stroke="#ffcd38" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
 
         <!-- fan -->
         <g class="wind" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M566 380h-44"/><path d="M562 412h-62"/><path d="M568 444h-40"/></g>
-        <path d="M660 430v148" stroke="var(--prop)" stroke-width="13"/><path d="M618 580q4-20 42-20t42 20Z" fill="var(--prop)"/>
-        <g transform="translate(660 412)"><circle r="68" fill="#fff" opacity=".9"/><g class="blades" fill="#2f8fe0"><path id="bl" d="M0 0C-34-14-34-54-6-60 20-56 14-22 0 0Z"/><use href="#bl" transform="rotate(120)"/><use href="#bl" transform="rotate(240)"/></g><circle r="68" fill="none" stroke="var(--prop)" stroke-width="7"/><circle r="11" fill="var(--prop)"/></g>
+        <path d="M660 430v148" stroke="#0d2e23" stroke-width="13"/><path d="M618 580q4-20 42-20t42 20Z" fill="#0d2e23"/>
+        <g transform="translate(660 412)"><circle r="68" fill="#fff" opacity=".9"/><g class="blades" fill="#2f8fe0"><path id="bl" d="M0 0C-34-14-34-54-6-60 20-56 14-22 0 0Z"/><use href="#bl" transform="rotate(120)"/><use href="#bl" transform="rotate(240)"/></g><circle r="68" fill="none" stroke="#0d2e23" stroke-width="7"/><circle r="11" fill="#0d2e23"/></g>
       </svg>
-      <span class="tag" id="tL" style="left:53%;top:.8%"></span>
-      <span class="tag" id="tP" style="left:23%;top:36%"></span>
-      <span class="tag" id="tF" style="left:88%;top:44%"></span>
-      <span class="tag" style="left:31%;top:85.5%">Node B</span>
-      <span class="tag" style="left:76%;top:85.5%">Node A</span>
-      <span class="tag" style="left:53.5%;top:93.5%">ESP-NOW link</span>
-    </div>
-
-    <form class="panel" id="dials" autocomplete="off">
-      <h2>Try my Smart Garden</h2>
-      <div class="dials">
-        <label for="soil-in">Soil moisture <output id="o-soil" for="soil-in"></output><input type="range" id="soil-in" min="0" max="100" value="28"></label>
-        <label for="temp-in">Temperature <output id="o-temp" for="temp-in"></output><input type="range" id="temp-in" min="20" max="42" value="34"></label>
-        <label for="light-in">Daylight <output id="o-light" for="light-in"></output><input type="range" id="light-in" min="0" max="100" value="80"></label>
-        <label for="tank-in">Water tank <output id="o-tank" for="tank-in"></output><input type="range" id="tank-in" min="0" max="100" value="72"></label>
-      </div>
-      <p id="why" aria-live="polite">Move a slider to change the readings and see how the garden responds.</p>
-      <p class="sub">A drawing that follows the default thresholds in <a href="https://github.com/NotHenryLe/smart-garden-iot/blob/main/firmware/lib/garden_logic/garden_logic.h" target="_blank" rel="noopener">the real firmware</a>.</p>
-    </form>
-  </div>
-</header>
-
-<main>
-  <section class="band" id="projects">
-    <div class="in">
-      <div class="head">
-        <div>
-          <p class="when">Nov – Dec 2026, individual course project at HCMUT</p>
-          <h2>Smart Garden IoT System</h2>
-        </div>
-        <p>A bench-tested prototype: two ESP32-S3 nodes, a Python gateway and the CoreIOT cloud platform monitor a plant pot and its water tank, and drive a pump, fan, grow light and shade.</p>
-      </div>
-      <ul class="facts">
-        <li><b>0 lost</b><h3>in 2,022 radio frames</h3><p>ESP-NOW link in C++ with CRC16, sequence numbers, acknowledged retries and automatic channel discovery, measured in bench tests.</p></li>
-        <li><b>48 / 48</b><h3>points kept in an outage</h3><p>A Python/FastAPI gateway between the local MQTT broker and the cloud routes commands, serves a local web console, and buffers to SQLite until the cloud returns.</p></li>
-        <li><b>~10 s</b><h3>to update the firmware</h3><p>A 921 KB image installs over the air on the LAN with checksum verification. Both faulty test images were rejected or rolled back automatically.</p></li>
-        <li><b>213</b><h3>unit tests</h3><p>77 in C++ and 136 in Python. A server-side rule chain automates watering, cooling, lighting and e-mail alarms, backed by an on-device pump safety interlock.</p></li>
-      </ul>
-      <div class="foot">
-        <p class="sub">C++, Python, ESP32-S3, ESP-NOW, MQTT, FastAPI, ThingsBoard, Docker</p>
-        <a class="btn" href="https://github.com/NotHenryLe/smart-garden-iot" target="_blank" rel="noopener">View the code</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="band deep" id="experience">
-    <div class="in">
-      <div class="head">
-        <div>
-          <p class="when">Jun – Aug 2026, Solution Consulting Intern</p>
-          <h2>Forecasting electricity prices at Viettel Solutions</h2>
-        </div>
-        <p>I built an AI agent prototype that forecasts the System Marginal Price (SMP) in Vietnam’s wholesale electricity market, 48 half-hour cycles per day. It was an independent counterpart to a commercial project for a power generation company.</p>
-      </div>
-      <div class="two">
-        <div class="bars">
-          <div>
-            <h3>Forecast error by horizon</h3>
-            <div class="bar"><span>Next cycle</span><i class="hit" style="width:28.75%">6.9%</i></div>
-            <div class="bar"><span>Day ahead</span><i style="width:100%">~24%</i></div>
-            <p class="sub" style="margin-top:14px">WAPE in the 2026 regime, lower is better. The rolling-origin backtest is robust to zero prices and covers 120 target days across 2021–2026.</p>
+            <span class="tag" id="tL" style="left:52.4%;top:2.4%"></span>
+            <span class="tag" id="tP" style="left:28.4%;top:37.6%"></span>
+            <span class="tag" id="tF" style="left:81%;top:44.6%"></span>
+            <span class="tag" style="left:34.8%;top:85.8%">Node B</span>
+            <span class="tag" style="left:70.8%;top:85.8%">Node A</span>
+            <span class="tag" style="left:52.8%;top:92.6%">ESP-NOW link</span>
           </div>
-          <div>
-            <h3>Why day-ahead is harder</h3>
-            <div class="split"><span class="hit" style="width:81%"><b>81%</b>of the error comes from the shape of the curve</span><span style="width:19%"><b>19%</b>the rest</span></div>
-            <p class="sub" style="margin-top:14px">This error decomposition showed that correcting the price level cannot close the day-ahead gap.</p>
-          </div>
+          <form class="ctl" id="dials" autocomplete="off">
+            <div class="dials">
+              <label for="soil-in">Soil moisture <output id="o-soil" for="soil-in"></output><input type="range" id="soil-in" min="0" max="100" value="28"></label>
+              <label for="temp-in">Temperature <output id="o-temp" for="temp-in"></output><input type="range" id="temp-in" min="20" max="42" value="34"></label>
+              <label for="light-in">Daylight <output id="o-light" for="light-in"></output><input type="range" id="light-in" min="0" max="100" value="80"></label>
+              <label for="tank-in">Water tank <output id="o-tank" for="tank-in"></output><input type="range" id="tank-in" min="0" max="100" value="72"></label>
+            </div>
+            <p class="why" id="why" aria-live="polite">Move a slider to see how the garden responds.</p>
+            <p class="soft">Follows the default thresholds in <a href="https://github.com/NotHenryLe/smart-garden-iot/blob/main/firmware/lib/garden_logic/garden_logic.h" target="_blank" rel="noopener">the real firmware</a>.</p>
+          </form>
         </div>
-        <ul class="list">
-          <li><h3>Market research and data</h3><p class="sub">Studied how SMP forms (merit-order dispatch, price cap, wet/dry hydro regimes, solar duck curve), ranked exogenous drivers by modeling value, and built a dual-write ingestion pipeline holding 95,000+ half-hourly cycles from 2021 to 2026.</p></li>
-          <li><h3>Models</h3><p class="sub">Compared SARIMAX harmonic regression, persistence baselines and an LSTM, then built a router that picks a forecast by horizon.</p></li>
-          <li><h3>Bilingual LLM layer</h3><p class="sub">Gemini only routes requests and narrates in Vietnamese or English. Deterministic Python computes every number, with a provenance record per forecast and an offline fallback.</p></li>
-          <li><h3>Interfaces and handover</h3><p class="sub">A FastAPI dashboard and chat console showing the 48-cycle curve with its P10–P90 band, plus a local wake-word voice interface in Vietnamese (Silero VAD, sherpa-onnx). Handed over to the team head as a documented, reproducible archive.</p></li>
+        <ul class="facts">
+          <li><b>0 of 2,022</b><h3>radio frames lost</h3><p>ESP-NOW link in C++ with CRC16, sequence numbers, acknowledged retries and automatic channel discovery, measured in bench tests.</p></li>
+          <li><b>48 / 48</b><h3>points kept through a cloud outage</h3><p>A Python/FastAPI gateway links the local MQTT broker to the cloud, with command routing, a local web console and SQLite buffering.</p></li>
+          <li><b>~10 s</b><h3>to update firmware over the air</h3><p>For a 921 KB image on the LAN, with checksum verification. Both faulty test images were rejected or rolled back automatically.</p></li>
+          <li><b>213</b><h3>unit tests</h3><p>77 in C++ and 136 in Python. A server-side rule chain automates watering, cooling, lighting and e-mail alarms, backed by an on-device pump safety interlock.</p></li>
         </ul>
       </div>
-      <div class="foot"><p class="sub">Python, statsmodels, PostgreSQL/TimescaleDB, FastAPI, Gemini API, ONNX</p></div>
+      <div class="stack"><p class="soft">C++, Python, ESP32-S3, ESP-NOW, MQTT, FastAPI, ThingsBoard, Docker</p><a class="btn" href="https://github.com/NotHenryLe/smart-garden-iot" target="_blank" rel="noopener">View the code</a></div>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band line" id="edge">
+    <div class="in">
+      <div class="head">
+        <div><p class="when">Oct – Dec 2025, project</p><h2>ESP32 IoT and Edge AI Applications</h2></div>
+        <p>A single ESP32 that senses its surroundings, shows and serves the readings itself, and runs a small machine learning model on the device.</p>
+      </div>
+      <div class="work">
+        <div class="art" id="edge-art" style="--ground:#ff8a68">
+          <div class="scene" style="aspect-ratio:900/560">
+            <svg viewBox="0 100 900 560" role="img" aria-label="Illustration of an ESP32 board with an LCD, a strip of NeoPixels, an LED and a phone showing its local web page.">
+              <path d="M-900 575h2700v900H-900Z" fill="#d95f3e"/>
+              <path d="M450 240v70" fill="none" stroke="#7a2a17" stroke-width="7"/>
+              <g id="pixels"></g>
+              <g id="board">
+                <rect x="290" y="300" width="320" height="210" rx="16" fill="#1c2027"/><path d="M450 300h144q16 0 16 16v178q0 16-16 16H450Z" fill="#13161b"/>
+                <g fill="#e3b341"><path d="M306 308h288v10H306ZM306 492h288v10H306Z"/></g><path d="M306 313h288M306 497h288" stroke="#1c2027" stroke-width="10" stroke-dasharray="6 12"/>
+                <rect x="380" y="340" width="150" height="130" rx="6" fill="#cfd5dc"/><path d="M455 340h69q6 0 6 6v118q0 6-6 6h-69Z" fill="#b3bbc5"/>
+                <text x="455" y="414" text-anchor="middle" font-size="27" font-weight="800" fill="#1c2027">ESP32</text>
+                <rect x="272" y="380" width="46" height="50" rx="5" fill="#dfe4e9"/>
+                <circle id="ledglow" cx="566" cy="360" r="26" fill="#ff5a4a" opacity=".45"/><circle id="led" cx="566" cy="360" r="11" fill="#ff5a4a"/>
+              </g>
+              <g transform="translate(60 300)"><rect width="190" height="118" rx="10" fill="#1d6b46"/><rect x="16" y="22" width="158" height="74" rx="5" fill="#b9e04b"/><g font-size="23" font-weight="600" fill="#1f3a10"><text x="26" y="54">Temp 29 °C</text><text x="26" y="84" id="lcd"></text></g></g>
+              <path d="M250 360h40" stroke="#7a2a17" stroke-width="7"/>
+              <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M632 380q14 25 0 50"/><path d="M652 362q26 43 0 86"/></g>
+              <g transform="translate(700 240)"><rect width="150" height="290" rx="22" fill="#1b1f27"/><rect x="10" y="12" width="130" height="266" rx="13" fill="#fff"/><rect x="24" y="36" width="70" height="12" rx="6" fill="#1b1f27"/><rect x="24" y="64" width="102" height="62" rx="8" fill="#eceef1"/><text x="75" y="106" text-anchor="middle" font-size="30" font-weight="800" fill="#1b1f27" id="web"></text><rect x="24" y="142" width="102" height="44" rx="8" fill="#eceef1"/><text x="36" y="171" font-size="20" font-weight="600" fill="#1b1f27">LED</text><rect id="tr" x="80" y="153" width="38" height="22" rx="11"/><circle id="tk" cy="164" r="8" fill="#fff"/><rect x="24" y="202" width="102" height="10" rx="5" fill="#dfe2e6"/><rect x="24" y="222" width="70" height="10" rx="5" fill="#dfe2e6"/></g>
+            </svg>
+            <span class="tag" style="left:50%;top:3.5%">NeoPixels follow humidity</span>
+            <span class="tag" style="left:17.5%;top:59.5%">LCD</span>
+            <span class="tag" style="left:47%;top:76%">TinyML on the chip</span>
+            <span class="tag" style="left:86%;top:79%">Web page</span>
+          </div>
+          <form class="ctl" autocomplete="off">
+            <div class="dials">
+              <label for="hum">Humidity <output id="o-hum" for="hum"></output><input type="range" id="hum" min="0" max="100" value="65"></label>
+              <div class="pick" style="align-self:center;justify-self:end;margin:0"><label><input type="checkbox" id="ledsw" checked><span>Board LED</span></label></div>
+            </div>
+            <p class="soft">An illustration of the build. Pixel colours are my drawing, not the original code.</p>
+          </form>
+        </div>
+        <ul class="facts roomy">
+          <li><h3>Multi-tasking firmware in C++</h3><p>Controls an LED and humidity-responsive NeoPixels at the same time, with temperature and humidity shown on an LCD.</p></li>
+          <li><h3>Works without a router</h3><p>In Access Point mode the ESP32 hosts its own web server, so a user can connect directly and control the device.</p></li>
+          <li><h3>Machine learning on the device</h3><p>Deployed a TinyML model to the ESP32 and evaluated its performance and accuracy for embedded use.</p></li>
+        </ul>
+      </div>
+      <div class="stack soft"><p>C++, ESP32, TinyML</p></div>
+    </div>
+  </section>
+
+  <section class="band line" id="teaching">
     <div class="in two">
-      <article>
-        <p class="when">Oct – Dec 2025, project</p>
-        <h2>ESP32 IoT and Edge AI Applications</h2>
-        <ul class="list">
-          <li>Programmed an ESP32 in C++ for multi-tasking control of an LED and humidity-responsive NeoPixels, with temperature and humidity shown on an LCD.</li>
-          <li>Set the ESP32 up in Access Point mode, hosting a local web server for direct interaction and device control.</li>
-          <li>Deployed a TinyML model on the device and evaluated its performance and accuracy.</li>
-        </ul>
-        <p class="sub" style="margin-top:18px">C++, ESP32, TinyML</p>
-      </article>
-      <article>
-        <p class="when">Jan 2025 – May 2026, Teaching Assistant</p>
-        <h2>Teaching English at the British Council</h2>
-        <ul class="list">
-          <li>Worked with native-speaking educators in a 100% English-speaking environment to deliver ESL lessons and manage the classroom.</li>
-          <li>Developed supplementary teaching materials and co-facilitated lessons to support comprehension and participation.</li>
-          <li>Wrote detailed daily progress reports and personalized feedback for parents.</li>
-        </ul>
-      </article>
+      <div><p class="when">Jan 2025 – May 2026, Teaching Assistant</p><h2>Teaching English at the British Council</h2></div>
+      <ul class="list">
+        <li>Worked with native-speaking educators in a 100% English-speaking environment to deliver ESL lessons and manage the classroom.</li>
+        <li>Developed supplementary teaching materials and co-facilitated lessons to support comprehension and participation.</li>
+        <li>Wrote detailed daily progress reports and personalized feedback for parents.</li>
+      </ul>
     </div>
   </section>
 
-  <section class="band rule">
-    <div class="in">
-      <div class="two">
-        <div id="education">
-          <p class="when">Expected graduation 2027</p>
-          <h2>Bachelor of Engineering in Computer Engineering</h2>
-          <p>Ho Chi Minh City University of Technology (HCMUT)</p>
-          <div class="courses">
-            <div><h3>Digital logic and VLSI</h3><ul class="sub"><li>Digital Systems</li><li>Logic Design with HDL (+Lab)</li><li>LSI Logic Design (+Lab)</li><li>Introduction to SoC (+Lab)</li></ul></div>
-            <div><h3>Embedded and architecture</h3><ul class="sub"><li>Microprocessors-Microcontrollers (+Lab)</li><li>Computer Architecture (+Lab)</li><li>Internet of Things</li></ul></div>
-            <div><h3>Electronics</h3><ul class="sub"><li>Electrical Electronic Circuits (+Lab)</li></ul></div>
-            <div><h3>Computer science</h3><ul class="sub"><li>Data Structures and Algorithms</li><li>Mathematical Modeling</li></ul></div>
-          </div>
-        </div>
-        <div id="skills">
-          <p class="when">Tools I work with</p>
-          <h2>Skills</h2>
-          <dl>
-            <div><dt>Programming</dt><dd>C/C++, Python, Verilog HDL</dd></div>
-            <div><dt>Hardware</dt><dd>ESP32/ESP32-S3, PlatformIO, ThingsBoard/CoreIOT, AIoT kits</dd></div>
-            <div><dt>IoT and web</dt><dd>MQTT, ESP-NOW, OTA firmware updates, WebSockets, HTML/CSS/JavaScript, Chart.js</dd></div>
-            <div><dt>Data and AI</dt><dd>Time-series forecasting (SARIMAX, rolling-origin backtesting), Pandas, NumPy, statsmodels, LLM tool-calling (Gemini API), ONNX speech processing</dd></div>
-            <div><dt>Backend</dt><dd>FastAPI, PostgreSQL/TimescaleDB</dd></div>
-            <div><dt>Software</dt><dd>STM32CubeIDE, Xilinx Vivado, Proteus, MobaXterm, VMware, Docker Compose, pytest</dd></div>
-            <div><dt>Systems</dt><dd>Linux (Ubuntu), Windows</dd></div>
-          </dl>
+  <section class="band line">
+    <div class="in two">
+      <div id="education">
+        <p class="when">Expected graduation 2027</p>
+        <h2>Bachelor of Engineering in Computer Engineering</h2>
+        <p style="margin-top:12px">Ho Chi Minh City University of Technology (HCMUT)</p>
+        <div class="courses">
+          <div><h3>Digital logic and VLSI</h3><ul class="soft"><li>Digital Systems</li><li>Logic Design with HDL (+Lab)</li><li>LSI Logic Design (+Lab)</li><li>Introduction to SoC (+Lab)</li></ul></div>
+          <div><h3>Embedded and architecture</h3><ul class="soft"><li>Microprocessors-Microcontrollers (+Lab)</li><li>Computer Architecture (+Lab)</li><li>Internet of Things</li></ul></div>
+          <div><h3>Electronics</h3><ul class="soft"><li>Electrical Electronic Circuits (+Lab)</li></ul></div>
+          <div><h3>Computer science</h3><ul class="soft"><li>Data Structures and Algorithms</li><li>Mathematical Modeling</li></ul></div>
         </div>
       </div>
-      <div class="also">
-        <div><h3>Languages</h3><p class="sub">Vietnamese and fluent English (IELTS 7.0, 2023)</p></div>
-        <div><h3>Activities</h3><p class="sub">Runner-up at “Sinh Viên Thế Hệ Mới” with research on an aloe vera food wrap</p></div>
-        <div><h3>Interests</h3><p class="sub">Badminton (12 years), soccer (12 years), chess (1 year)</p></div>
+      <div id="skills">
+        <h2 style="margin-bottom:16px">Skills</h2>
+        <dl>
+          <div><dt>Programming</dt><dd>C/C++, Python, Verilog HDL</dd></div>
+          <div><dt>Data and AI</dt><dd>Time-series forecasting (SARIMAX, rolling-origin backtesting), Pandas, NumPy, statsmodels, LLM tool-calling (Gemini API), PyTorch, YOLO object detection, ONNX Runtime (speech and vision)</dd></div>
+          <div><dt>Backend</dt><dd>FastAPI, PostgreSQL/TimescaleDB, Redis</dd></div>
+          <div><dt>IoT and web</dt><dd>MQTT, ESP-NOW, OTA firmware updates, WebSockets, HTML/CSS/JavaScript, Next.js, Chart.js</dd></div>
+          <div><dt>Hardware</dt><dd>ESP32/ESP32-S3, PlatformIO, ThingsBoard/CoreIOT, AIoT kits</dd></div>
+          <div><dt>Software</dt><dd>STM32CubeIDE, Xilinx Vivado, Proteus, MobaXterm, VMware, Docker Compose, pytest, Unity</dd></div>
+          <div><dt>Systems</dt><dd>Linux (Ubuntu), Windows</dd></div>
+        </dl>
       </div>
+    </div>
+  </section>
+
+  <section class="band line">
+    <div class="in also">
+      <div><h3 class="soft">Award</h3><p>Runner-up at “Sinh Viên Thế Hệ Mới” with research on an aloe vera food wrap</p></div>
+      <div><h3 class="soft">Languages</h3><p>Vietnamese and fluent English (IELTS 7.0, 2023)</p></div>
+      <div><h3 class="soft">Interests</h3><p>Badminton (12 years), soccer (12 years), chess (1 year)</p></div>
     </div>
   </section>
 </main>
 
 <footer id="contact">
-  <svg viewBox="0 0 1200 560" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-    <circle cx="960" cy="380" r="170" fill="var(--sun)"/>
-    <path d="M0 440c200-70 380 20 600-20s400-60 600 10v130H0Z" fill="var(--hill-far)"/>
-    <path d="M0 480c260-40 420 20 680-4s360-30 520 4v80H0Z" fill="var(--hill)"/>
-    <path d="M0 506h1200v54H0Z" fill="var(--ground)"/>
-  </svg>
   <div class="in">
-    <h2>Working on something with sensors, firmware or data?</h2>
+    <img src="hl-logo.svg" alt="" width="72" height="72">
+    <h2>Get in touch</h2>
     <p>I’m based in Ho Chi Minh City, Vietnam. Email is the best way to reach me.</p>
     <a class="mail" href="mailto:hoangleq765@gmail.com">hoangleq765@gmail.com</a>
     <div class="row">
@@ -429,18 +532,71 @@
 <script>
 {
   const $ = id => document.getElementById(id), root = document.documentElement;
+  const radios = (name, fn) => { for (const r of document.getElementsByName(name)) r.addEventListener('change', () => fn(r.value)); };
+  for (const f of document.forms) f.addEventListener('submit', e => e.preventDefault());
 
   $('theme').addEventListener('click', () => {
     const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
     root.dataset.theme = dark ? 'light' : 'dark';
     try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
   });
-
   $('copy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText('hoangleq765@gmail.com'); $('copy').textContent = 'Copied'; }
     catch (e) { $('copy').textContent = 'Copy failed'; }
     setTimeout(() => { $('copy').textContent = 'Copy email'; }, 1800);
   });
+
+  /* Forecast: an illustrative duck curve over 48 half-hour cycles */
+  const bump = (h, at, w) => Math.exp(-(((h - at) / w) ** 2));
+  const level = h => 500 - 95 * bump(h, 8.5, 2.6) + 62 * bump(h, 12.6, 2.6) - 250 * bump(h, 19, 2.7) - 20 * bump(h, 23.5, 3);
+  const X = h => 86 + h * 728 / 24;
+  const pts = Array.from({ length: 49 }, (_, i) => [X(i / 2), level(i / 2), i / 2]);
+  const path = a => 'M' + a.map(([x, y]) => x.toFixed(1) + ' ' + y.toFixed(1)).join('L');
+  const half = h => 30 + 22 * bump(h, 19, 3.5) + 12 * bump(h, 12, 4);
+  $('area').setAttribute('d', `M-900 610V${level(0)}H86L${path(pts).slice(1)}H1800V610Z`);
+  $('mid').setAttribute('d', path(pts)); $('seen').setAttribute('d', path(pts));
+  $('band').setAttribute('d', path([...pts.map(([x, y, h]) => [x, y - half(h)]), ...[...pts].reverse().map(([x, y, h]) => [x, y + half(h)])]) + 'Z');
+  $('dot').setAttribute('transform', `translate(${X(16)} ${level(16)})`);
+  const horizon = v => {
+    $('forecast-art').className = 'art is-' + v;
+    $('wape').textContent = v === 'next' ? '6.9%' : '~24%';
+    $('wape-t').textContent = v === 'next' ? 'error (WAPE) at the next cycle' : 'error (WAPE) at day-ahead';
+    $('fc-why').textContent = v === 'next' ? 'One half-hour cycle ahead, starting from the latest prices.' : 'All 48 cycles of the next day, drawn with a P10–P90 uncertainty band.';
+  };
+  radios('horizon', horizon); horizon('day');
+
+  /* Parking: compare the exit with the entry record */
+  const exits = {
+    ok: { bad: [], plate: '00A-123.45', car: '#e8543f', why: 'Everything matches the entry record, so the barrier opens.' },
+    swap: { bad: ['Plate'], plate: '00A-678.90', car: '#e8543f', why: 'The plate differs from the one recorded at entry. The exit is held.' },
+    cover: { bad: ['Plate'], note: 'unreadable', plate: '00A-123.45', car: '#e8543f', why: 'The plate cannot be read in full, so it cannot be matched. The exit is held.' },
+    dup: { bad: ['Colour', 'Appearance'], plate: '00A-123.45', car: '#2f8f86', why: 'The plate matches, but the vehicle does not look like the one that entered. The exit is held.' }
+  };
+  const icon = ok => `<svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="${ok ? '#1d8a4e' : '#c4302b'}"/><path d="${ok ? 'M5 9.3l2.8 2.8L13 6.6' : 'M6 6l6 6M12 6l-6 6'}" fill="none" stroke="#fff" stroke-width="2"/></svg>`;
+  const exit = v => {
+    const s = exits[v], ok = !s.bad.length;
+    $('plate').textContent = s.plate; $('car').style.setProperty('--car', s.car);
+    $('cover').setAttribute('visibility', v === 'cover' ? 'visible' : 'hidden');
+    $('arm').style.transform = ok ? 'rotate(68deg)' : 'none';
+    $('lamp').setAttribute('fill', ok ? '#37c871' : '#ff4b3e');
+    $('gate').textContent = ok ? 'Open' : 'Held'; $('gate').className = 'tag ' + (ok ? 'on' : 'no');
+    $('checks').innerHTML = ['Card', 'Plate', 'Type', 'Colour', 'Appearance'].map(c => { const good = !s.bad.includes(c); return `<li class="${good ? '' : 'bad'}">${icon(good)}${c}${good ? '' : ' ' + (s.note || 'mismatch')}</li>`; }).join('');
+    $('pk-why').textContent = s.why;
+  };
+  radios('exit', exit); exit('ok');
+
+  /* Edge: humidity drives the pixels, the LCD and the web page */
+  const edge = () => {
+    const h = +$('hum').value, on = $('ledsw').checked, lit = Math.round(h / 12.5);
+    $('o-hum').textContent = $('web').textContent = h + '%'; $('lcd').textContent = `Hum  ${h} %`;
+    $('pixels').innerHTML = '<rect x="236" y="184" width="428" height="62" rx="12" fill="#1c2027"/>' + Array.from({ length: 8 }, (_, i) => {
+      const x = 268 + i * 52, c = `hsl(${190 - i * 4 + h * .6} 95% 62%)`, a = i < lit;
+      return `${a ? `<circle cx="${x}" cy="215" r="25" fill="${c}" opacity=".3"/>` : ''}<rect x="${x - 15}" y="200" width="30" height="30" rx="5" fill="${a ? c : '#3a404a'}"/>`;
+    }).join('');
+    $('led').setAttribute('fill', on ? '#ff5a4a' : '#5a2a26'); $('ledglow').setAttribute('opacity', on ? .45 : 0);
+    $('tr').setAttribute('fill', on ? '#1d8a4e' : '#a4a9b2'); $('tk').setAttribute('cx', on ? 107 : 91);
+  };
+  $('hum').addEventListener('input', edge); $('ledsw').addEventListener('change', edge); edge();
 
   /* Aloe leaves, back to front: angle, length, half width, bend, shade */
   const leaves = [[-34, 268, 26, -50, 0], [32, 272, 26, 52, 0], [-14, 306, 27, -20, 0], [15, 296, 27, 24, 0],
@@ -466,7 +622,7 @@
     const s = $('scene');
     s.classList.toggle('wet', pump); s.classList.toggle('windy', fan > 0); s.classList.toggle('lit', lamp);
     s.style.setProperty('--spin', fan === 100 ? '.45s' : '1.1s');
-    $('top').style.setProperty('--gloom', Math.min(1, (100 - v.light) / 80 - .15).toFixed(2));
+    $('garden-art').style.setProperty('--gloom', Math.min(1, (100 - v.light) / 80 - .15).toFixed(2));
     $('c1').style.transform = `translateX(${(v.light * 1.6 - 20).toFixed(0)}px)`;
     $('c2').style.transform = `translateX(${(40 - v.light * .6).toFixed(0)}px)`;
     const h = 196 * v.tank / 100; $('water').setAttribute('y', 578 - h); $('water').setAttribute('height', h);
@@ -493,7 +649,6 @@
     }[changed];
   };
   for (const k of keys) $(k + '-in').addEventListener('input', () => update(k));
-  $('dials').addEventListener('submit', e => e.preventDefault());
   update();
 }
 </script>
