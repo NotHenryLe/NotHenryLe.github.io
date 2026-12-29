@@ -11,7 +11,9 @@
 <meta property="og:url" content="https://nothenryle.github.io/">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131417" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316181d'/%3E%3Cpath d='M12 16v32M28 16v32M12 32h16M38 16v32h15' fill='none' stroke='%23fff' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -19,11 +21,11 @@
   try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <style>
-  :root { color-scheme: light; --bg: #fff; --ink: #16181d; --soft: #585e68; --rule: #dfe2e6; --btn: #16181d; --on-btn: #fff; }
+  :root { color-scheme: light; --bg: #fff; --ink: #1b1f27; --soft: #585e68; --rule: #dfe2e6; --btn: #1b1f27; --on-btn: #fff; }
   @media (prefers-color-scheme: dark) {
-    :root:not([data-theme=light]) { color-scheme: dark; --bg: #131417; --ink: #f1f2f4; --soft: #a4a9b2; --rule: #30333a; --btn: #f1f2f4; --on-btn: #16181d; }
+    :root:not([data-theme=light]) { color-scheme: dark; --bg: #131417; --ink: #f1f2f4; --soft: #a4a9b2; --rule: #30333a; --btn: #f1f2f4; --on-btn: #1b1f27; }
   }
-  :root[data-theme=dark] { color-scheme: dark; --bg: #131417; --ink: #f1f2f4; --soft: #a4a9b2; --rule: #30333a; --btn: #f1f2f4; --on-btn: #16181d; }
+  :root[data-theme=dark] { color-scheme: dark; --bg: #131417; --ink: #f1f2f4; --soft: #a4a9b2; --rule: #30333a; --btn: #f1f2f4; --on-btn: #1b1f27; }
 
   * { box-sizing: border-box; min-width: 0; margin: 0; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -49,7 +51,7 @@
   nav { display: flex; align-items: center; gap: 4px 24px; padding-block: 14px; }
   nav a { text-decoration: none; font-weight: 500; line-height: 44px; }
   nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-  nav .me { font-weight: 800; font-size: 20px; letter-spacing: -.02em; margin-right: auto; }
+  nav .me { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; letter-spacing: -.02em; margin-right: auto; }
   nav button { width: 44px; height: 44px; border: 0; background: none; color: inherit; cursor: pointer; display: grid; place-items: center; }
 
   /* Hero */
@@ -71,8 +73,8 @@
   .scene { position: relative; z-index: -1; margin-top: auto; aspect-ratio: 900 / 690; }
   .scene > svg { display: block; width: 100%; height: 100%; overflow: visible; }
   .scene text { font-family: "Be Vietnam Pro", system-ui, sans-serif; }
-  .tag { position: absolute; translate: -50% 0; padding: 3px 10px; border-radius: 7px; background: #fff; color: #16181d; font-size: 14px; font-weight: 500; white-space: nowrap; }
-  .tag.on { background: #16181d; color: #fff; }
+  .tag { position: absolute; translate: -50% 0; padding: 3px 10px; border-radius: 7px; background: #fff; color: #1b1f27; font-size: 14px; font-weight: 500; white-space: nowrap; }
+  .tag.on { background: #1b1f27; color: #fff; }
   .tag.no { background: #b3261e; color: #fff; }
   .ctl { margin: 0 14px 14px; padding: 14px 18px 16px; border: 0; border-radius: 12px; background: var(--bg); }
   .ctl p { font-size: 15px; line-height: 1.5; }
@@ -136,7 +138,7 @@
   .also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
   .also p { font-size: 18px; line-height: 1.45; }
 
-  footer { background: #16181d; color: #fff; padding: clamp(56px, 6vw, 88px) max(5vw, 20px) 28px; --btn: #fff; --on-btn: #16181d; }
+  footer { background: #1b1f27; color: #fff; padding: clamp(56px, 6vw, 88px) max(5vw, 20px) 28px; --btn: #fff; --on-btn: #1b1f27; }
   footer .in { display: grid; gap: 20px; justify-items: start; }
   footer p { font-size: 18px; }
   .mail { font-size: clamp(21px, 3.4vw, 38px); font-weight: 800; letter-spacing: -.02em; text-decoration-thickness: 3px; }
@@ -172,7 +174,7 @@
 
 <header class="hero" id="top">
   <nav class="in" aria-label="Sections">
-    <a class="me" href="#top">Hoang Le</a>
+    <a class="me" href="#top"><img src="hl-logo.svg" alt="" width="40" height="40">Hoang Le</a>
     <a class="sec" href="#forecast">Work</a>
     <a class="sec" href="#teaching">Teaching</a>
     <a class="sec" href="#education">Education</a>
@@ -274,25 +276,25 @@
               <path d="M190 690 262 520M622 690 548 520" stroke="#f2c230" stroke-width="9"/>
               <g id="car">
                 <ellipse cx="400" cy="548" rx="190" ry="14" fill="#000" opacity=".28"/>
-                <path d="M252 490h54v44q0 14-14 14h-26q-14 0-14-14ZM494 490h54v44q0 14-14 14h-26q-14 0-14-14Z" fill="#16181d"/>
+                <path d="M252 490h54v44q0 14-14 14h-26q-14 0-14-14ZM494 490h54v44q0 14-14 14h-26q-14 0-14-14Z" fill="#1b1f27"/>
                 <path d="M278 352 306 262q8-24 34-24h120q26 0 34 24l28 90Z" fill="var(--car, #e8543f)"/>
                 <path d="M296 350 320 272q4-12 18-12h124q14 0 18 12l24 78Z" fill="#26364d"/><path d="M400 260h62q14 0 18 12l24 78h-60Z" fill="#3b506e"/>
                 <path d="M262 330h-20q-14 0-14 12v10h42ZM538 330h20q14 0 14 12v10h-42Z" fill="var(--car, #e8543f)"/>
                 <path d="M240 392q4-46 52-46h216q48 0 52 46v88q0 24-24 24H264q-24 0-24-24Z" fill="var(--car, #e8543f)"/>
                 <path d="M470 346h38q48 0 52 46v88q0 24-24 24h-66Z" fill="#000" opacity=".16"/>
                 <path d="M256 388q4-18 24-18h30q-2 34-36 34h-18ZM544 388q-4-18-24-18h-30q2 34 36 34h18Z" fill="#fff4cf"/>
-                <rect x="330" y="372" width="140" height="28" rx="8" fill="#16181d"/>
-                <rect x="318" y="420" width="164" height="50" rx="6" fill="#fff" stroke="#16181d" stroke-width="3"/>
-                <text id="plate" x="400" y="454" text-anchor="middle" font-size="26" font-weight="800" fill="#16181d" textLength="140" lengthAdjust="spacingAndGlyphs">00A-123.45</text>
+                <rect x="330" y="372" width="140" height="28" rx="8" fill="#1b1f27"/>
+                <rect x="318" y="420" width="164" height="50" rx="6" fill="#fff" stroke="#1b1f27" stroke-width="3"/>
+                <text id="plate" x="400" y="454" text-anchor="middle" font-size="26" font-weight="800" fill="#1b1f27" textLength="140" lengthAdjust="spacingAndGlyphs">00A-123.45</text>
                 <path id="cover" d="M384 412l108 6-4 62-112-4Z" fill="#8a6f55" visibility="hidden"/>
               </g>
-              <path d="M700 250v300" stroke="#16181d" stroke-width="11"/><path d="M716 236 640 214l-9 34 76 22Z" fill="#f3f5f7"/><path d="M640 214l-9 34-17-5 9-34Z" fill="#16181d"/>
+              <path d="M700 250v300" stroke="#1b1f27" stroke-width="11"/><path d="M716 236 640 214l-9 34 76 22Z" fill="#f3f5f7"/><path d="M640 214l-9 34-17-5 9-34Z" fill="#1b1f27"/>
               <path d="M620 238 300 420v60l190 0Z" fill="#5aa6ff" opacity=".2"/>
               <g transform="translate(748 510)">
                 <rect x="-28" y="-46" width="62" height="130" rx="8" fill="#f2c230"/><path d="M4-46h22q8 0 8 8V76q0 8-8 8H4Z" fill="#d3a31b"/>
-                <rect x="-16" y="16" width="38" height="28" rx="5" fill="#16181d"/><circle id="lamp" cx="3" cy="30" r="7" fill="#37c871"/>
+                <rect x="-16" y="16" width="38" height="28" rx="5" fill="#1b1f27"/><circle id="lamp" cx="3" cy="30" r="7" fill="#37c871"/>
                 <g id="arm"><path d="M0-10h-600v20H0Z" fill="#fff"/><path d="M-60-10h-60v20h60ZM-180-10h-60v20h60ZM-300-10h-60v20h60ZM-420-10h-60v20h60ZM-540-10h-60v20h60Z" fill="#d8362a"/></g>
-                <circle r="13" fill="#16181d"/>
+                <circle r="13" fill="#1b1f27"/>
               </g>
             </svg>
             <span class="tag" id="gate" style="left:83.5%;top:87.5%"></span>
@@ -440,7 +442,7 @@
               <g transform="translate(60 300)"><rect width="190" height="118" rx="10" fill="#1d6b46"/><rect x="16" y="22" width="158" height="74" rx="5" fill="#b9e04b"/><g font-size="23" font-weight="600" fill="#1f3a10"><text x="26" y="54">Temp 29 °C</text><text x="26" y="84" id="lcd"></text></g></g>
               <path d="M250 360h40" stroke="#7a2a17" stroke-width="7"/>
               <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M632 380q14 25 0 50"/><path d="M652 362q26 43 0 86"/></g>
-              <g transform="translate(700 240)"><rect width="150" height="290" rx="22" fill="#16181d"/><rect x="10" y="12" width="130" height="266" rx="13" fill="#fff"/><rect x="24" y="36" width="70" height="12" rx="6" fill="#16181d"/><rect x="24" y="64" width="102" height="62" rx="8" fill="#eceef1"/><text x="75" y="106" text-anchor="middle" font-size="30" font-weight="800" fill="#16181d" id="web"></text><rect x="24" y="142" width="102" height="44" rx="8" fill="#eceef1"/><text x="36" y="171" font-size="20" font-weight="600" fill="#16181d">LED</text><rect id="tr" x="80" y="153" width="38" height="22" rx="11"/><circle id="tk" cy="164" r="8" fill="#fff"/><rect x="24" y="202" width="102" height="10" rx="5" fill="#dfe2e6"/><rect x="24" y="222" width="70" height="10" rx="5" fill="#dfe2e6"/></g>
+              <g transform="translate(700 240)"><rect width="150" height="290" rx="22" fill="#1b1f27"/><rect x="10" y="12" width="130" height="266" rx="13" fill="#fff"/><rect x="24" y="36" width="70" height="12" rx="6" fill="#1b1f27"/><rect x="24" y="64" width="102" height="62" rx="8" fill="#eceef1"/><text x="75" y="106" text-anchor="middle" font-size="30" font-weight="800" fill="#1b1f27" id="web"></text><rect x="24" y="142" width="102" height="44" rx="8" fill="#eceef1"/><text x="36" y="171" font-size="20" font-weight="600" fill="#1b1f27">LED</text><rect id="tr" x="80" y="153" width="38" height="22" rx="11"/><circle id="tk" cy="164" r="8" fill="#fff"/><rect x="24" y="202" width="102" height="10" rx="5" fill="#dfe2e6"/><rect x="24" y="222" width="70" height="10" rx="5" fill="#dfe2e6"/></g>
             </svg>
             <span class="tag" style="left:50%;top:3.5%">NeoPixels follow humidity</span>
             <span class="tag" style="left:17.5%;top:59.5%">LCD</span>
@@ -515,6 +517,7 @@
 
 <footer id="contact">
   <div class="in">
+    <img src="hl-logo.svg" alt="" width="72" height="72">
     <h2>Get in touch</h2>
     <p>I’m based in Ho Chi Minh City, Vietnam. Email is the best way to reach me.</p>
     <a class="mail" href="mailto:hoangleq765@gmail.com">hoangleq765@gmail.com</a>
